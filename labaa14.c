@@ -21,7 +21,7 @@ int Max(int* arr, int n, int A)
     return max;
 }
 
-int main(void)
+int main()
 {
     setlocale(LC_ALL, "RUS");
     int arr[100];
