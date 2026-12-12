@@ -71,15 +71,18 @@ $$
 
 **Рисунок 1 — Выбор режима работы программы (`main`).**
 
-![Блок-схема функции main](images/main.png)
+<img width="1192" height="972" alt="main" src="https://github.com/user-attachments/assets/6272ca2b-6dc8-4ae3-b68f-eed3cd500598" />
+
 
 **Рисунок 2 — Алгоритм обработки входных данных (`process_file`).**
 
-![Блок-схема обработки входных данных](images/process_file.png)
+<img width="1122" height="1587" alt="process_file" src="https://github.com/user-attachments/assets/2b16535f-51a3-4184-897c-207b9bff2771" />
+
 
 **Рисунок 3 — Вычисление показателя качества (`calc_quality`).**
 
-![Блок-схема вычисления Q](images/calc_quality.png)
+<img width="1072" height="657" alt="calc_quality" src="https://github.com/user-attachments/assets/33365697-3c80-4df3-87e8-5f7e4441c6dc" />
+
 
 ## Результаты работы программы
 
